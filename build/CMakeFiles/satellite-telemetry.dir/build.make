@@ -76,57 +76,57 @@ CMakeFiles/satellite-telemetry.dir/main.cpp.o: CMakeFiles/satellite-telemetry.di
 CMakeFiles/satellite-telemetry.dir/main.cpp.o: /Users/anushkalal/satellite-telemetry/main.cpp
 CMakeFiles/satellite-telemetry.dir/main.cpp.o: CMakeFiles/satellite-telemetry.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/anushkalal/satellite-telemetry/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/satellite-telemetry.dir/main.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/main.cpp.o -MF CMakeFiles/satellite-telemetry.dir/main.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/main.cpp.o -c /Users/anushkalal/satellite-telemetry/main.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/main.cpp.o -MF CMakeFiles/satellite-telemetry.dir/main.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/main.cpp.o -c /Users/anushkalal/satellite-telemetry/main.cpp
 
 CMakeFiles/satellite-telemetry.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/satellite-telemetry.dir/main.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/main.cpp > CMakeFiles/satellite-telemetry.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/main.cpp > CMakeFiles/satellite-telemetry.dir/main.cpp.i
 
 CMakeFiles/satellite-telemetry.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/satellite-telemetry.dir/main.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/main.cpp -o CMakeFiles/satellite-telemetry.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/main.cpp -o CMakeFiles/satellite-telemetry.dir/main.cpp.s
 
 CMakeFiles/satellite-telemetry.dir/csv.cpp.o: CMakeFiles/satellite-telemetry.dir/flags.make
 CMakeFiles/satellite-telemetry.dir/csv.cpp.o: /Users/anushkalal/satellite-telemetry/csv.cpp
 CMakeFiles/satellite-telemetry.dir/csv.cpp.o: CMakeFiles/satellite-telemetry.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/anushkalal/satellite-telemetry/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/satellite-telemetry.dir/csv.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/csv.cpp.o -MF CMakeFiles/satellite-telemetry.dir/csv.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/csv.cpp.o -c /Users/anushkalal/satellite-telemetry/csv.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/csv.cpp.o -MF CMakeFiles/satellite-telemetry.dir/csv.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/csv.cpp.o -c /Users/anushkalal/satellite-telemetry/csv.cpp
 
 CMakeFiles/satellite-telemetry.dir/csv.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/satellite-telemetry.dir/csv.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/csv.cpp > CMakeFiles/satellite-telemetry.dir/csv.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/csv.cpp > CMakeFiles/satellite-telemetry.dir/csv.cpp.i
 
 CMakeFiles/satellite-telemetry.dir/csv.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/satellite-telemetry.dir/csv.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/csv.cpp -o CMakeFiles/satellite-telemetry.dir/csv.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/csv.cpp -o CMakeFiles/satellite-telemetry.dir/csv.cpp.s
 
 CMakeFiles/satellite-telemetry.dir/network.cpp.o: CMakeFiles/satellite-telemetry.dir/flags.make
 CMakeFiles/satellite-telemetry.dir/network.cpp.o: /Users/anushkalal/satellite-telemetry/network.cpp
 CMakeFiles/satellite-telemetry.dir/network.cpp.o: CMakeFiles/satellite-telemetry.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/anushkalal/satellite-telemetry/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/satellite-telemetry.dir/network.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/network.cpp.o -MF CMakeFiles/satellite-telemetry.dir/network.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/network.cpp.o -c /Users/anushkalal/satellite-telemetry/network.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/network.cpp.o -MF CMakeFiles/satellite-telemetry.dir/network.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/network.cpp.o -c /Users/anushkalal/satellite-telemetry/network.cpp
 
 CMakeFiles/satellite-telemetry.dir/network.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/satellite-telemetry.dir/network.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/network.cpp > CMakeFiles/satellite-telemetry.dir/network.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/network.cpp > CMakeFiles/satellite-telemetry.dir/network.cpp.i
 
 CMakeFiles/satellite-telemetry.dir/network.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/satellite-telemetry.dir/network.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/network.cpp -o CMakeFiles/satellite-telemetry.dir/network.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/network.cpp -o CMakeFiles/satellite-telemetry.dir/network.cpp.s
 
 CMakeFiles/satellite-telemetry.dir/simulation.cpp.o: CMakeFiles/satellite-telemetry.dir/flags.make
 CMakeFiles/satellite-telemetry.dir/simulation.cpp.o: /Users/anushkalal/satellite-telemetry/simulation.cpp
 CMakeFiles/satellite-telemetry.dir/simulation.cpp.o: CMakeFiles/satellite-telemetry.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/anushkalal/satellite-telemetry/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/satellite-telemetry.dir/simulation.cpp.o"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/simulation.cpp.o -MF CMakeFiles/satellite-telemetry.dir/simulation.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/simulation.cpp.o -c /Users/anushkalal/satellite-telemetry/simulation.cpp
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/satellite-telemetry.dir/simulation.cpp.o -MF CMakeFiles/satellite-telemetry.dir/simulation.cpp.o.d -o CMakeFiles/satellite-telemetry.dir/simulation.cpp.o -c /Users/anushkalal/satellite-telemetry/simulation.cpp
 
 CMakeFiles/satellite-telemetry.dir/simulation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/satellite-telemetry.dir/simulation.cpp.i"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/simulation.cpp > CMakeFiles/satellite-telemetry.dir/simulation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/anushkalal/satellite-telemetry/simulation.cpp > CMakeFiles/satellite-telemetry.dir/simulation.cpp.i
 
 CMakeFiles/satellite-telemetry.dir/simulation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/satellite-telemetry.dir/simulation.cpp.s"
-	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/simulation.cpp -o CMakeFiles/satellite-telemetry.dir/simulation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/anushkalal/satellite-telemetry/simulation.cpp -o CMakeFiles/satellite-telemetry.dir/simulation.cpp.s
 
 # Object files for target satellite-telemetry
 satellite__telemetry_OBJECTS = \

@@ -4,13 +4,15 @@
 #include <vector>
 #include <map>
 #include <utility>
+using namespace std;
+
 class NetworkGraph {
-    std::map<std::string, std::vector<std::pair<std::string,int>>> adj;
+    map<string, vector<pair<string,int>>> adj;
 public:
-    void addLink(const std::string&, const std::string&, int);
-    void disableLink(const std::string&, const std::string&);
-    std::vector<std::string> shortestPath(const std::string&, const std::string&) const;
-    int pathCost(const std::vector<std::string>&) const;
+    void addLink(const string&, const string&, int);
+    void disableLink(const string&, const string&);
+    vector<string> shortestPath(const string&, const string&) const;
+    int pathCost(const vector<string>&) const;
     void displayLinks() const;
 };
 #endif

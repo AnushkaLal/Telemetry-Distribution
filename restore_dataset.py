@@ -27,7 +27,6 @@ with open(FULL_OUTPUT, "w", newline="") as output:
     writer.writeheader()
     writer.writerows(rows)
 
-# Recreate the deterministic 5,000-record sample.
 random.seed(42)
 sample = random.sample(rows, 5000)
 sample.sort(key=lambda row: row["timestamp"])
